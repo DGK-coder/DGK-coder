@@ -97,17 +97,6 @@ Relational database design for a videogame store, including entity-relationship 
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DGK-coder&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DGK-coder&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-</p>
-
----
 
 ## Connect with Me
 
