@@ -104,6 +104,9 @@ Relational database design for a videogame store, including entity-relationship 
   <a href="https://github.com/DGK-coder">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://www.linkedin.com/in/david-garc%C3%ADa-danchuk-b58a70353/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
