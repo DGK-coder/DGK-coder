@@ -110,7 +110,3 @@ Relational database design for a videogame store, including entity-relationship 
 </p>
 
 ---
-
-<p align="center">
-  <i>Building software. Learning every day.</i>
-</p>
